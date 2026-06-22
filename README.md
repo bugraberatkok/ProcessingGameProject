@@ -9,7 +9,7 @@ You pilot an experimental alien interception craft navigating a high-speed orbit
 *   **Resource Management:** You have a limited laser magazine (5 shots). Depleting your ammo forces a critical 2-second reload penalty where you are defenseless.
 *   **Risk vs. Reward:** Collect glowing blue Energy Orbs to heal and boost your score, but doing so requires flying into the hazardous spawn lanes.
 
-## ⚙️ Technical Highlights (Portfolio Notes)
+## ⚙️ Technical Highlights
 
 This project was intentionally over-engineered to showcase robust software architecture and graphics programming concepts:
 
